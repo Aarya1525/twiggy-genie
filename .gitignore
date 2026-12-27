@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & secrets (NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# Local database files (auto-seeded from twiggy_genie_v1 on startup)
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# Eval output artifacts (optional — we can keep eval summary in README or commit eval_results.json)
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
